@@ -19,6 +19,6 @@ Open `index.html` directly in a browser to view the page. No build step or local
 ## Design System
 
 CSS variables defined in `:root`:
-- `--color-accent: #ff0080` (hot pink) for highlights and app icon
+- `--color-accent: #0080ff` (blue) for highlights and app icon
 - Dark surfaces (`--color-bg: #0a0a0b`, `--color-surface: #1a1a1c`)
 - Typography uses SF Pro via system font stack: `-apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif`
