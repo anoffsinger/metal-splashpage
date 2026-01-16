@@ -1,0 +1,315 @@
+:root {
+    --color-bg: #0d0a10;
+    --color-surface: #1a1a1c;
+    --color-accent: #ff0080;
+    --color-accent-glow: rgba(255, 0, 128, 0.3);
+    --color-text: #f0f0f0;
+    --color-text-muted: #888888;
+    --font-system: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: var(--font-system);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6rem;
+    padding: 2rem;
+    position: relative;
+}
+
+/* Content Section */
+.content {
+    max-width: 400px;
+    animation: fadeInUp 0.8s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hero */
+.hero {
+    margin-bottom: 2.5rem;
+}
+
+.app-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, var(--color-accent) 0%, #cc0066 100%);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 16px 48px var(--color-accent-glow);
+}
+
+.icon-placeholder {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: white;
+}
+
+.title {
+    font-size: 4rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--color-text);
+    line-height: 1;
+    margin-bottom: 0.75rem;
+}
+
+.tagline {
+    font-size: 1.25rem;
+    color: var(--color-text-muted);
+    font-weight: 400;
+}
+
+/* App Store Button */
+.app-store-buttons {
+    animation: fadeInUp 0.8s ease-out 0.15s both;
+}
+
+.store-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.875rem 1.5rem;
+    background: var(--color-surface);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    color: var(--color-text);
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.store-button:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.store-icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.store-text {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.store-label {
+    font-size: 0.65rem;
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.store-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 1px;
+}
+
+/* iPhone Mockup */
+.phone-mockup {
+    animation: fadeInUp 0.8s ease-out 0.3s both;
+}
+
+.iphone-frame {
+    width: 280px;
+    height: 570px;
+    background: #1c1c1e;
+    border-radius: 50px;
+    padding: 12px;
+    position: relative;
+    box-shadow:
+        0 0 0 1px rgba(255, 255, 255, 0.1),
+        0 40px 80px rgba(0, 0, 0, 0.5),
+        0 0 100px var(--color-accent-glow);
+}
+
+.iphone-notch {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 34px;
+    background: #0d0a10;
+    border-radius: 20px;
+    z-index: 10;
+}
+
+.iphone-screen {
+    width: 100%;
+    height: 100%;
+    background: #0d0a10;
+    border-radius: 40px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.screen-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, #1a1a1c 0%, #0d0a10 100%);
+}
+
+.placeholder-text {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    opacity: 0.5;
+}
+
+/* Footer */
+.footer {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    animation: fadeInUp 0.8s ease-out 0.45s both;
+}
+
+.footer-links {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-bottom: 0.75rem;
+}
+
+.footer-links a {
+    color: var(--color-text-muted);
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: var(--color-accent);
+}
+
+.divider {
+    color: rgba(255, 255, 255, 0.2);
+}
+
+.copyright {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    opacity: 0.6;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        gap: 3rem;
+        padding-top: 4rem;
+        padding-bottom: 8rem;
+    }
+
+    .content {
+        text-align: center;
+        order: 1;
+    }
+
+    .app-icon {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .phone-mockup {
+        order: 2;
+    }
+
+    .iphone-frame {
+        width: 240px;
+        height: 490px;
+        border-radius: 44px;
+        padding: 10px;
+    }
+
+    .iphone-notch {
+        top: 10px;
+        width: 100px;
+        height: 28px;
+    }
+
+    .iphone-screen {
+        border-radius: 34px;
+    }
+
+    .footer {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        transform: none;
+        order: 3;
+        margin-top: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .title {
+        font-size: 3rem;
+    }
+
+    .tagline {
+        font-size: 1.1rem;
+    }
+
+    .iphone-frame {
+        width: 200px;
+        height: 408px;
+        border-radius: 36px;
+        padding: 8px;
+    }
+
+    .iphone-notch {
+        top: 8px;
+        width: 80px;
+        height: 24px;
+        border-radius: 16px;
+    }
+
+    .iphone-screen {
+        border-radius: 28px;
+    }
+}
