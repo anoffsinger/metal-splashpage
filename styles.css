@@ -1,8 +1,8 @@
 :root {
     --color-bg: #0d0a10;
     --color-surface: #1a1a1c;
-    --color-accent: #ff0080;
-    --color-accent-glow: rgba(255, 0, 128, 0.3);
+    --color-accent: #0080ff;
+    --color-accent-glow: rgba(0, 128, 255, 0.3);
     --color-text: #f0f0f0;
     --color-text-muted: #888888;
     --font-system: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
@@ -63,7 +63,7 @@ body {
     width: 80px;
     height: 80px;
     margin-bottom: 1.5rem;
-    background: linear-gradient(135deg, var(--color-accent) 0%, #cc0066 100%);
+    background: linear-gradient(135deg, var(--color-accent) 0%, #0055cc 100%);
     border-radius: 18px;
     display: flex;
     align-items: center;
